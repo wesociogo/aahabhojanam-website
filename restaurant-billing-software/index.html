@@ -1,268 +1,140 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>Restaurant Billing Software in India | AahaBhojanam</title>
-
-  <meta name="description" content="Simplify restaurant billing with AahaBhojanam. Manage POS billing, orders, KOT and QR ordering with a connected platform for restaurants and cafés.">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ef">
+  <title>Restaurant Billing Software & POS System | AahaBhojanam</title>
+  <meta name="description" content="Simplify restaurant billing, POS orders and kitchen workflows with AahaBhojanam. Explore restaurant billing software for restaurants, cafés, bakeries and cloud kitchens.">
+  <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://aahabhojanam.co.in/restaurant-billing-software/">
-
-  <meta name="robots" content="index, follow">
-
-  <meta property="og:title" content="Restaurant Billing Software | AahaBhojanam">
-  <meta property="og:description" content="Explore restaurant billing, POS, KOT and QR ordering with AahaBhojanam.">
-  <meta property="og:url" content="https://aahabhojanam.co.in/restaurant-billing-software/">
-  <meta property="og:type" content="website">
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--orange:#f4510b;--brown:#54200d;--green:#398d19;--cream:#fff8ef;--ink:#2c211c;--muted:#796b63;--line:#eadfd3}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffdf9;color:var(--ink);font-family:'DM Sans',sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    .header{position:sticky;top:0;z-index:10;background:#fffdf9ed;backdrop-filter:blur(12px);border-bottom:1px solid #54200d12}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.logo img{display:block;width:165px;height:56px;object-fit:contain}
+    .navlinks{display:flex;align-items:center;gap:24px;font-size:13px;font-weight:700;color:#69574c}.navlinks a:hover,.textlink{color:var(--orange)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 19px;border-radius:9px;background:var(--orange);color:#fff;font-weight:800;font-size:14px;border:1px solid var(--orange);transition:.2s}
+    .btn:hover{background:#d94108;transform:translateY(-1px)}.btn.secondary{background:transparent;color:var(--brown);border-color:#d9c9bb}
+    .menu{display:none;border:1px solid var(--line);border-radius:8px;background:#fff;padding:9px 12px;color:var(--brown);font-size:19px}
+    .hero{background:var(--cream);padding:76px 0 70px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#54200d17 .7px,transparent .7px);background-size:18px 18px;opacity:.45}
+    .heroGrid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center}
+    .eyebrow,.label{color:var(--green);font-size:11px;font-weight:800;letter-spacing:1.4px;text-transform:uppercase}
+    .eyebrow{display:inline-block;background:#edf5e8;border:1px solid #dcebd4;border-radius:99px;padding:8px 13px;letter-spacing:.3px;text-transform:none;font-size:12px}
+    h1,h2,h3{font-family:Manrope,sans-serif}h1{font-size:clamp(38px,5vw,60px);line-height:1.08;letter-spacing:-2.5px;color:var(--brown);margin:22px 0}
+    h1 em,h2 em{font-style:normal;color:var(--orange)}.lead{max-width:650px;color:#76665c;font-size:16px;line-height:1.85}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.trust{margin-top:20px;color:#77685e;font-size:13px}
+    .visual{background:#fff;border:1px solid #eee3d9;border-radius:20px;padding:26px;box-shadow:0 24px 65px #54200d1b;transform:rotate(1deg)}
+    .visualTop{display:flex;justify-content:space-between;font-size:12px;color:var(--brown);font-weight:700}.pill{color:var(--green);background:#edf5e8;border-radius:20px;padding:4px 9px}
+    .visualPanel{margin:22px 0 14px;padding:22px;border-radius:13px;background:linear-gradient(120deg,#fff0e3,#fff9f2)}
+    .visualPanel small{color:var(--orange);font-weight:800;letter-spacing:1.3px}.visualPanel h3{font-size:22px;color:var(--brown);margin:7px 0}
+    .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{padding:15px;border:1px solid #f0e9e2;border-radius:11px}.tile b{display:block;color:var(--brown);font:800 15px Manrope}.tile span{font-size:12px;color:#99887c}
+    .section{padding:78px 0}.sectionHead{max-width:760px;margin-bottom:32px}.section h2{font-size:clamp(30px,4vw,44px);line-height:1.15;letter-spacing:-1.5px;color:var(--brown);margin:12px 0}
+    .sectionIntro{color:var(--muted);max-width:760px}.featureGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .feature{padding:24px;border:1px solid var(--line);border-radius:14px;background:#fff}.feature .num{color:var(--orange);font-weight:800;font-size:12px}.feature h3{color:var(--brown);font-size:17px;margin:12px 0 7px}.feature p{font-size:14px;color:var(--muted);margin:0}
+    .soft{background:#fbf5ed}.audienceGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:28px}.audience{padding:20px;border-radius:13px;background:#fff;border:1px solid var(--line)}.audience h3{font-size:16px;color:var(--brown);margin:0 0 6px}.audience p{font-size:13px;color:var(--muted);margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.callout{background:var(--brown);color:#fff;border-radius:18px;padding:30px}.callout h2{color:#fff;margin-top:0}.callout p{color:#e7d3c7}.callout .btn{background:var(--orange);border-color:var(--orange)}
+    .faq{max-width:850px}.faq details{padding:18px 0;border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font:700 16px Manrope;color:var(--brown)}.faq details p{color:var(--muted);font-size:14px;margin-bottom:0}
+    footer{background:#2d160e;color:#fff;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:30px;align-items:center}.foot p{font-size:13px;color:#c4b0a4}.footlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:#e6d7ce}
+    @media(max-width:850px){.navlinks,.navCta{display:none}.menu{display:block}.mobile{display:none;padding:8px 20px 18px;background:#fffdf9}.mobile.open{display:grid}.mobile a{padding:12px 0;border-top:1px solid var(--line);font-weight:700;color:var(--brown)}.heroGrid,.split{grid-template-columns:1fr;gap:30px}.visual{transform:none}.featureGrid{grid-template-columns:repeat(2,1fr)}.audienceGrid{grid-template-columns:repeat(2,1fr)}.section{padding:60px 0}.foot{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.wrap{width:calc(100% - 30px)}.hero{padding:48px 0}.heroGrid{gap:24px}h1{font-size:38px;letter-spacing:-1.5px}.actions{flex-direction:column}.actions .btn{width:100%}.featureGrid,.audienceGrid{grid-template-columns:1fr}.visual{padding:17px}.section{padding:48px 0}.footlinks{gap:12px 18px}}
+  </style>
   <script type="application/ld+json">
   {
-    "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Restaurant Billing Software",
-    "description": "Restaurant billing and POS software with billing, orders, KOT and QR ordering features.",
-    "url": "https://aahabhojanam.co.in/restaurant-billing-software/",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "AahaBhojanam",
-      "url": "https://aahabhojanam.co.in/"
-    }
+    "@context":"https://schema.org",
+    "@type":"WebPage",
+    "name":"Restaurant Billing Software & POS System | AahaBhojanam",
+    "url":"https://aahabhojanam.co.in/restaurant-billing-software/",
+    "description":"Restaurant billing software for billing, POS orders and kitchen workflows.",
+    "about":{"@type":"SoftwareApplication","name":"AahaBhojanam","applicationCategory":"BusinessApplication","applicationSubCategory":"Restaurant POS and Billing Software","operatingSystem":"Web","url":"https://aahabhojanam.co.in/","description":"AahaBhojanam brings restaurant billing, POS orders, kitchen workflows and business operations together in one platform."}
   }
   </script>
-
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      color: #252525;
-      line-height: 1.7;
-      background: #fff;
-    }
-    header, main, footer {
-      width: min(1080px, 90%);
-      margin: auto;
-    }
-    header {
-      padding: 24px 0;
-      border-bottom: 1px solid #eee;
-    }
-    header a, footer a { color: #176b50; text-decoration: none; }
-    .hero { padding: 75px 0 55px; }
-    h1 { font-size: clamp(34px, 5vw, 52px); line-height: 1.15; }
-    h2 { font-size: 30px; margin-top: 45px; }
-    p { color: #555; }
-    .cta {
-      display: inline-block;
-      padding: 13px 22px;
-      background: #176b50;
-      color: white;
-      border-radius: 7px;
-      text-decoration: none;
-      margin: 12px 8px 12px 0;
-    }
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 20px;
-      margin: 25px 0;
-    }
-    .feature {
-      padding: 22px;
-      border: 1px solid #e8e8e8;
-      border-radius: 10px;
-    }
-    .feature h3 { margin-top: 0; }
-    section { padding: 15px 0; }
-    .note { font-size: 14px; color: #777; }
-    footer { padding: 35px 0; margin-top: 50px; border-top: 1px solid #eee; }
-  </style>
 </head>
-
 <body>
-
-<header>
-  <a href="/">AahaBhojanam</a>
-  <span> | Restaurant Billing Software</span>
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="/" aria-label="AahaBhojanam home"><img src="/public/images/ab%20logo.png" alt="AahaBhojanam"></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#features">Features</a><a href="#business-types">Who it's for</a><a href="#faq">FAQs</a></nav>
+    <a class="btn navCta" href="tel:+917899589799">Call for a demo</a>
+    <button class="menu" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="mobile">☰</button>
+  </div>
+  <nav class="mobile" id="mobile" aria-label="Mobile navigation"><a href="#features">Features</a><a href="#business-types">Who it's for</a><a href="#faq">FAQs</a><a href="tel:+917899589799">Call for a demo</a></nav>
 </header>
-
 <main>
   <section class="hero">
-    <p>RESTAURANT BILLING & POS SOLUTION</p>
-
-    <h1>Restaurant Billing Software to Simplify Your Daily Operations</h1>
-
-    <p>
-      Manage restaurant billing, POS orders and kitchen workflows
-      with AahaBhojanam. Bring important everyday operations together
-      through one connected platform designed for food businesses.
-    </p>
-
-    <a class="cta" href="tel:+917899589799">Call for a Demo</a>
-    <a class="cta" href="/">Explore AahaBhojanam</a>
-
-    <p class="note">Ask our team about the 14-day free demo.</p>
-  </section>
-
-  <section>
-    <h2>What Is Restaurant Billing Software?</h2>
-
-    <p>
-      Restaurant billing software helps food businesses manage customer
-      bills, orders and daily transactions in a more organised way.
-      A restaurant POS system brings billing and order workflows into
-      a connected digital workspace.
-    </p>
-
-    <p>
-      AahaBhojanam is designed to bring restaurant billing, POS,
-      Kitchen Order Tickets (KOT), QR ordering and business visibility
-      together for restaurants, cafés and cloud kitchens.
-    </p>
-  </section>
-
-  <section>
-    <h2>Restaurant Billing and POS Features</h2>
-
-    <div class="features">
-      <div class="feature">
-        <h3>Restaurant Billing</h3>
-        <p>
-          Create customer bills and organise everyday checkout
-          through a dedicated billing workflow.
-        </p>
+    <div class="wrap heroGrid">
+      <div>
+        <span class="eyebrow">Restaurant billing & POS solution</span>
+        <h1>Restaurant Billing Software to <em>Simplify Your Daily Operations</em></h1>
+        <p class="lead">Manage restaurant billing, POS orders and kitchen workflows with AahaBhojanam. Bring important everyday operations together through one connected platform designed for restaurants, cafés, bakeries and cloud kitchens.</p>
+        <div class="actions"><a class="btn" href="tel:+917899589799">Call for a demo</a><a class="btn secondary" href="#features">Explore features</a></div>
+        <p class="trust">Ask our team about the 14-day free demo.</p>
       </div>
-
-      <div class="feature">
-        <h3>POS Order Management</h3>
-        <p>
-          Bring order taking and billing into a connected
-          restaurant workflow.
-        </p>
-      </div>
-
-      <div class="feature">
-        <h3>Kitchen Order Tickets (KOT)</h3>
-        <p>
-          Coordinate order information between the front-of-house
-          and kitchen teams.
-        </p>
-      </div>
-
-      <div class="feature">
-        <h3>QR Ordering</h3>
-        <p>
-          Explore QR-based ordering capabilities available
-          through AahaBhojanam plans.
-        </p>
-      </div>
-
-      <div class="feature">
-        <h3>Cloud Features</h3>
-        <p>
-          Access the platform's connected cloud capabilities
-          according to your selected plan.
-        </p>
-      </div>
-
-      <div class="feature">
-        <h3>Business Reports</h3>
-        <p>
-          The Plus plan includes report analysis to help
-          you review business activity.
-        </p>
+      <div class="visual" aria-label="Illustration of connected restaurant operations">
+        <div class="visualTop"><span>AahaBhojanam workspace</span><span class="pill">One platform</span></div>
+        <div class="visualPanel"><small>RESTAURANT OPERATIONS</small><h3>Keep the day moving.</h3><span style="color:#796b63;font-size:13px">A connected view from the counter to the kitchen.</span></div>
+        <div class="tiles"><div class="tile"><b>Billing</b><span>Checkout workflow</span></div><div class="tile"><b>POS orders</b><span>Order management</span></div><div class="tile"><b>Kitchen</b><span>KOT workflow</span></div><div class="tile"><b>Reports</b><span>Business visibility</span></div></div>
       </div>
     </div>
-
-    <p class="note">
-      Product capabilities are being developed. Final availability
-      may vary by plan and release. GST and report analysis are
-      listed under the Plus plan.
-    </p>
   </section>
-
-  <section>
-    <h2>Who Can Use AahaBhojanam?</h2>
-
-    <p>
-      AahaBhojanam is designed for restaurants, cafés, bakeries,
-      cloud kitchens and other food businesses looking to organise
-      billing and order workflows.
-    </p>
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="sectionHead"><div class="label">Core capabilities</div><h2>Restaurant POS and billing tools for <em>everyday service.</em></h2><p class="sectionIntro">AahaBhojanam brings key food-business workflows into one place. Product capabilities and availability may vary by plan and release.</p></div>
+      <div class="featureGrid">
+        <article class="feature"><span class="num">01 / BILLING</span><h3>Restaurant billing</h3><p>Create bills and keep the checkout process organised during service.</p></article>
+        <article class="feature"><span class="num">02 / POS</span><h3>POS order workflows</h3><p>Manage order taking and follow orders through your restaurant workflow.</p></article>
+        <article class="feature"><span class="num">03 / KITCHEN</span><h3>Kitchen Order Tickets</h3><p>Use KOT workflows to help coordinate orders between the counter and kitchen.</p></article>
+        <article class="feature"><span class="num">04 / UTILITIES</span><h3>Everyday utilities</h3><p>Access the utilities included with your selected AahaBhojanam plan.</p></article>
+        <article class="feature"><span class="num">05 / REPORTING</span><h3>Business reporting</h3><p>Plus plan includes report analysis to help review business activity.</p></article>
+        <article class="feature"><span class="num">06 / PLAN OPTIONS</span><h3>Choose a suitable plan</h3><p>Basic and Plus plans are available with six-month and annual durations.</p></article>
+      </div>
+    </div>
   </section>
-
-  <section>
-    <h2>Why Explore AahaBhojanam?</h2>
-
-    <p>
-      Instead of juggling disconnected processes, explore a platform
-      that brings billing, POS orders and kitchen workflows together.
-      Choose a plan based on your business requirements and speak
-      with our team about the available features.
-    </p>
+  <section class="section soft" id="business-types">
+    <div class="wrap">
+      <div class="sectionHead"><div class="label">Designed for food businesses</div><h2>Restaurant management for <em>different kinds of kitchens.</em></h2><p class="sectionIntro">AahaBhojanam is positioned for food businesses that want billing, orders and kitchen workflows brought together.</p></div>
+      <div class="audienceGrid">
+        <article class="audience"><h3>Restaurants</h3><p>Bring billing, orders and kitchen coordination into one workflow.</p></article>
+        <article class="audience"><h3>Cafés</h3><p>Support counter service and everyday customer orders.</p></article>
+        <article class="audience"><h3>Bakeries</h3><p>Keep sales and operational workflows more organised.</p></article>
+        <article class="audience"><h3>Cloud kitchens</h3><p>Coordinate order and kitchen activity through a connected platform.</p></article>
+      </div>
+    </div>
   </section>
-
-  <section>
-    <h2>Explore AahaBhojanam Plans</h2>
-
-    <p>
-      AahaBhojanam offers Basic and Plus plans with six-month
-      and annual billing durations. Contact our team for current
-      plan details, pricing and feature availability.
-    </p>
-
-    <a class="cta" href="/#pricing">View Plans</a>
-    <a class="cta" href="tel:+918123519289">Talk to Our Team</a>
+  <section class="section">
+    <div class="wrap split">
+      <div><div class="label">A simpler way to work</div><h2>From the counter to the kitchen, <em>keep operations connected.</em></h2><p class="sectionIntro">Running a food business means balancing orders, billing and preparation. AahaBhojanam is designed to bring these important everyday workflows together in one platform.</p></div>
+      <div class="callout"><h2>Explore AahaBhojanam</h2><p>Talk to our team to understand the plans, product capabilities and 14-day demo.</p><a class="btn" href="tel:+917899589799">Call +91 78995 89799</a></div>
+    </div>
   </section>
-
-  <section>
-    <h2>Frequently Asked Questions</h2>
-
-    <h3>What is restaurant billing software?</h3>
-    <p>
-      It is software used by restaurants to organise customer
-      billing and related order workflows digitally.
-    </p>
-
-    <h3>What is POS software in a restaurant?</h3>
-    <p>
-      Restaurant POS software helps manage sales transactions
-      and order-related activities at the point of service.
-    </p>
-
-    <h3>Does AahaBhojanam support KOT?</h3>
-    <p>
-      Yes. KOT is included in the features listed for
-      AahaBhojanam's Basic and Plus plans.
-    </p>
-
-    <h3>Does AahaBhojanam offer a free demo?</h3>
-    <p>
-      A 14-day free demo is available. Contact our team
-      to discuss getting started.
-    </p>
-
-    <h3>How can I enquire about AahaBhojanam?</h3>
-    <p>
-      Call +91 78995 89799 or +91 81235 19289 to speak
-      with the AahaBhojanam team.
-    </p>
+  <section class="section soft" id="faq">
+    <div class="wrap faq">
+      <div class="sectionHead"><div class="label">Frequently asked questions</div><h2>Restaurant billing software <em>FAQs.</em></h2></div>
+      <details><summary>What is AahaBhojanam?</summary><p>AahaBhojanam is a web-based business software platform that brings restaurant billing, POS orders, kitchen workflows and business operations together.</p></details>
+      <details><summary>Which types of food businesses is AahaBhojanam designed for?</summary><p>AahaBhojanam is presented for restaurants, cafés, bakeries and cloud kitchens.</p></details>
+      <details><summary>Does AahaBhojanam support KOT?</summary><p>KOT is included in the listed Basic and Plus plan features. Contact the team for a product walkthrough.</p></details>
+      <details><summary>Is a free demo available?</summary><p>A 14-day free demo is available. Contact the AahaBhojanam team to get started.</p></details>
+      <details><summary>How can I know which plan is right for my business?</summary><p>Contact the team to discuss the Basic and Plus plans and confirm the features available for your requirements.</p></details>
+    </div>
   </section>
 </main>
-
-<footer>
-  <p>
-    AahaBhojanam — A product by
-    <a href="https://pentabytelabs.com/">Penta Byte Labs</a>.
-  </p>
-  <p>
-    <a href="/">Home</a> |
-    <a href="tel:+917899589799">Contact</a>
-  </p>
-</footer>
-
+<footer><div class="wrap foot"><div><a class="logo" href="/"><img src="/public/images/ab%20logo.png" alt="AahaBhojanam"></a><p>Smarter Business, Better Bhojanam. · A product by Penta Byte Labs</p></div><div class="footlinks"><a href="/">Home</a><a href="/#pricing">Pricing</a><a href="tel:+917899589799">+91 78995 89799</a><a href="tel:+918123519289">+91 81235 19289</a></div></div></footer>
+<script>
+  const menu=document.getElementById('menu');
+  const mobile=document.getElementById('mobile');
+  menu.addEventListener('click',()=>{
+    const open=mobile.classList.toggle('open');
+    menu.setAttribute('aria-expanded',String(open));
+    menu.setAttribute('aria-label',open?'Close menu':'Open menu');
+    menu.textContent=open?'✕':'☰';
+  });
+  mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    mobile.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';
+  }));
+</script>
 </body>
 </html>
