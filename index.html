@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fff8ef">
+<meta name="description" content="AahaBhojanam brings restaurant billing, orders, kitchen workflows and business operations together in one simple platform.">
+<title>AahaBhojanam | Smarter Business, Better Bhojanam</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--o:#f4510b;--b:#54200d;--g:#398d19;--cream:#fff8ef;--ink:#2c211c;--muted:#796b63;--line:#eadfd3}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--ink);background:#fffdf9;font-family:'DM Sans',sans-serif}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}a{text-decoration:none;color:inherit}.header{height:78px;position:sticky;top:0;z-index:9;background:#fffdf9ed;backdrop-filter:blur(14px);border-bottom:1px solid #54200d12}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.logo{width:205px;height:68px;object-fit:contain}.navlinks{display:flex;gap:30px;font-size:13px;font-weight:700;color:#69574c}.navlinks a:hover{color:var(--o)}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--o);color:white;border:0;border-radius:9px;padding:14px 20px;font-size:13px;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{background:#d94108;transform:translateY(-2px)}.btn.outline{background:transparent;color:var(--b);border:1px solid #d9c9bb}.btn.dark{background:var(--b)}.menu{display:none;background:white;border:1px solid var(--line);border-radius:8px;padding:9px;color:var(--b)}.mobile{display:none}.hero{position:relative;overflow:hidden;background:var(--cream);padding:78px 0 25px}.hero:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#54200d17 .7px,transparent .7px);background-size:18px 18px;opacity:.4}.heroGrid{position:relative;display:grid;grid-template-columns:1fr 1.02fr;gap:38px;align-items:center}.eyebrow,.label{display:flex;align-items:center;gap:9px;color:var(--g);font-size:10px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.eyebrow{width:max-content;text-transform:none;letter-spacing:.2px;font-size:12px;background:#edf5e8;border:1px solid #dcebd4;border-radius:99px;padding:9px 13px}.dot{width:7px;height:7px;background:var(--g);border-radius:50%}.hero h1,.section h2{font:800 clamp(39px,5vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2.7px;color:var(--b);margin:24px 0 18px}.hero h1 em,.section h2 em{font-style:normal;color:var(--o)}.lead{font-size:15px;line-height:1.85;color:#76665c;max-width:520px}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:27px}.proof{display:flex;align-items:center;gap:9px;color:#77685e;font-size:12px;font-weight:600;margin-top:27px}.check{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#e7f2e0;color:var(--g)}.visual{min-height:430px;position:relative;display:grid;place-items:center}.orbit{position:absolute;width:480px;height:330px;border:1px solid #f4510b26;border-radius:50%;transform:rotate(-18deg)}.dash{position:relative;z-index:2;width:min(100%,475px);background:white;border:1px solid #eee3d9;border-radius:18px;padding:21px;box-shadow:0 28px 80px #54200d20;transform:rotate(-2deg)}.dashTop,.dashBottom{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--b)}.live{display:inline-block;width:7px;height:7px;border-radius:50%;background:#65ad3b;margin-right:7px}.muted{color:#a39489}.welcome{margin:22px 0 16px;background:linear-gradient(115deg,#fff2e6,#fff9f2);border-radius:12px;padding:17px;display:flex;align-items:center;justify-content:space-between}.mini{font-size:9px;letter-spacing:1.4px;color:var(--o);font-weight:800}.welcome h3{font:800 18px Manrope;color:var(--b);margin:7px 0 3px}.welcome p{font-size:10px;color:#8a776a;margin:0}.utensil{width:45px;height:45px;border-radius:12px;background:#ffe0cb;color:var(--o);display:grid;place-items:center;font-size:22px}.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px}.metric{border:1px solid #f0e9e2;border-radius:10px;padding:12px}.metric span,.metric small{display:block;color:#99887c;font-size:10px}.metric b{display:block;color:var(--b);font:800 16px Manrope;margin:5px 0 3px}.metric small{font-size:9px}.dashBottom{border-top:1px solid #f0e9e2;margin-top:16px;padding-top:13px;color:#8c7b70;font-size:9px}.float{position:absolute;z-index:3;background:white;border:1px solid #eee3d9;border-radius:11px;padding:11px 13px;display:flex;align-items:center;gap:9px;box-shadow:0 12px 30px #54200d1c;font-size:11px;color:var(--b);font-weight:800}.float small{display:block;color:#99887c;font-size:9px;font-weight:500;margin-top:3px}.float.a{right:0;top:24px}.float.c{left:0;bottom:25px}.floatIcon{width:32px;height:32px;border-radius:9px;display:grid;place-items:center;background:#fff0e6;color:var(--o);font-size:17px}.float.c .floatIcon{background:#edf5e8;color:var(--g)}.stamp{position:absolute;z-index:4;right:2px;bottom:0;width:88px;height:88px;border:5px solid var(--cream);border-radius:50%;background:var(--g);color:white;display:grid;place-content:center;text-align:center;transform:rotate(9deg);font:800 11px/1.3 Manrope}.stamp small{font-size:8px;letter-spacing:2px}.heroFoot{position:relative;border-top:1px solid #54200d20;margin-top:43px;padding-top:18px;display:flex;justify-content:center;gap:17px;color:#987e6d;font-size:9px;letter-spacing:2px;font-weight:800}.heroFoot i{width:4px;height:4px;border-radius:50%;background:var(--o);align-self:center}.section{padding:100px 0}.intro{display:grid;grid-template-columns:1.05fr .8fr;gap:110px}.section h2{font-size:clamp(33px,4vw,47px);letter-spacing:-1.8px;line-height:1.15;margin:18px 0 0}.copy{padding-top:26px}.copy p,.sectionText{font-size:14px;line-height:1.85;color:var(--muted)}.link{display:inline-flex;gap:8px;color:var(--o);font-size:13px;font-weight:800;margin-top:8px}.features{background:#fbf5ed}.heading{display:flex;align-items:end;justify-content:space-between;gap:50px;margin-bottom:40px}.heading>p{max-width:310px;color:var(--muted);font-size:13px;line-height:1.8}.grid3{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}.feature{padding:26px;min-height:220px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#ffffff55;position:relative}.featureIcon{width:42px;height:42px;border-radius:11px;background:#ffeadc;color:var(--o);display:grid;place-items:center;font-size:20px}.feature:nth-child(3n+2) .featureIcon{background:#edf4e8;color:var(--g)}.feature:nth-child(3n) .featureIcon{background:#f1e7de;color:var(--b)}.num{position:absolute;right:25px;top:33px;color:#c6b5a7;font-size:10px;font-weight:800}.feature h3,.audience h3{font:800 16px Manrope;color:var(--b);margin:20px 0 8px}.feature p,.audience p{font-size:11px;line-height:1.8;color:#86766b;margin:0}.note{font-size:10px;color:#968579;margin-top:17px}.solutions{background:var(--cream);display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center}.audiences{display:grid;grid-template-columns:1fr 1fr;gap:13px}.audience{background:#fffdf9;border:1px solid #f0e4d7;border-radius:13px;padding:21px;min-height:160px}.audienceIcon{width:40px;height:40px;border-radius:10px;background:#fff0e5;color:var(--o);display:grid;place-items:center;font-size:20px}.audience h3{margin:14px 0 6px;font-size:14px}.workflow{text-align:center}.workflow .label{justify-content:center}.workflowSteps{display:grid;grid-template-columns:1fr 35px 1fr 35px 1fr;align-items:center;margin-top:48px}.stepIcon{width:64px;height:64px;border-radius:18px;background:#fff0e5;color:var(--o);display:grid;place-items:center;margin:0 auto 15px;font-size:25px}.step:nth-child(3) .stepIcon{background:#edf5e8;color:var(--g)}.step span{font-size:9px;letter-spacing:1.5px;color:#a08c7c;font-weight:800}.step h3{font:800 16px Manrope;color:var(--b);margin:9px 0}.step p{font-size:11px;line-height:1.7;color:#8c7c70;max-width:210px;margin:auto}.arrow{color:#d5c5b7}.about{background:var(--b);color:white;display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.art{height:300px;display:grid;place-items:center;position:relative}.plate{width:200px;height:200px;border-radius:50%;background:var(--cream);display:grid;place-items:center;box-shadow:0 18px 70px #0003;transform:rotate(-10deg)}.plateInner{width:160px;height:160px;border:1px solid #f1c6a7;border-radius:50%;display:grid;place-content:center;text-align:center;color:var(--o);font-size:34px}.plateInner b{font:800 12px Manrope;letter-spacing:4px;color:var(--b)}.ring{position:absolute;width:300px;height:300px;border:1px solid #ffffff2a;border-radius:50%}.about .label{color:#a5d28b}.about h2{color:white}.about p{color:#d2bdb0}.by{border-left:2px solid var(--o);padding-left:14px;margin-top:25px}.by small,.by b{display:block}.by small{font-size:9px;letter-spacing:1.5px;color:#c7a995}.by b{font:800 16px Manrope;margin:5px 0}.demo{background:#fbf5ed;display:grid;grid-template-columns:.9fr 1fr;gap:90px;align-items:center}.points{display:grid;gap:12px;margin-top:23px;font-size:12px;color:#77675d}.points span:before{content:"✓";color:var(--g);font-weight:900;margin-right:9px}.formCard{background:white;border:1px solid #eee2d7;border-radius:17px;padding:28px;box-shadow:0 20px 55px #54200d12}.formCard h3{font:800 22px Manrope;color:var(--b);margin:7px 0 22px}.form{display:grid;gap:14px}.form label{display:grid;gap:7px;font-size:11px;font-weight:700;color:#66544a}.form input,.form select{height:43px;border:1px solid #e9ded4;border-radius:8px;padding:0 11px;background:#fffdf9;font:12px 'DM Sans';outline:none}.form input:focus,.form select:focus{border-color:var(--o);box-shadow:0 0 0 3px #f4510b17}.row{display:grid;grid-template-columns:1fr 1fr;gap:11px}.full{width:100%}.fine{text-align:center;font-size:9px;color:#a09084}.success{text-align:center;color:var(--g);padding:30px 8px}.success h3{color:var(--b)}.success p{font-size:12px;line-height:1.7;color:var(--muted)}footer{background:#2d160e;color:white}.footMain{padding:50px 0 35px;display:flex;justify-content:space-between;gap:50px}.footLogo{width:210px;filter:brightness(1.08)}.footMain p{font:700 12px Manrope;color:#f5a06d}.footMain small{font-size:10px;color:#bda99d}.footLinks{display:flex;gap:70px}.footLinks div{display:grid;gap:11px;align-content:start}.footLinks b{font:800 11px Manrope}.footLinks a{font-size:11px;color:#c4b0a4}.footBottom{border-top:1px solid #ffffff20;padding:17px 0 20px;display:flex;justify-content:space-between;color:#9f897c;font-size:9px}
+
+@media(max-width:800px){.wrap{width:min(100% - 34px,570px)}.navlinks,.navCta{display:none}.menu{display:block}.mobile.open{display:grid;position:absolute;top:78px;left:0;right:0;background:#fffdf9;padding:12px 22px 18px;border-bottom:1px solid var(--line)}.mobile a{padding:13px 4px;border-bottom:1px solid #f2e9e1;font-size:13px;font-weight:700;color:var(--b)}.hero{padding:55px 0 22px}.heroGrid,.intro,.solutions,.about,.demo{grid-template-columns:1fr;gap:25px}.hero h1{font-size:clamp(40px,10vw,56px)}.visual{min-height:370px}.dash{width:94%;padding:16px}.float.a{right:0;top:12px}.float.c{left:0;bottom:10px}.stamp{width:78px;height:78px}.heroFoot{margin-top:25px;font-size:7px;gap:8px}.section{padding:70px 0}.copy{padding-top:0}.heading{display:block}.heading>p{margin-top:14px}.grid3{grid-template-columns:1fr 1fr}.feature{padding:19px;min-height:205px}.feature h3{font-size:14px}.solutions{gap:30px}.workflowSteps{grid-template-columns:1fr;gap:16px}.arrow{transform:rotate(90deg)}.about{gap:12px}.art{height:250px;order:2}.aboutCopy{order:1}.demo{gap:28px}.footMain{display:grid;gap:30px}.footLinks{gap:55px}.footBottom{gap:9px;flex-direction:column}}
+@media(max-width:430px){.grid3,.audiences{grid-template-columns:1fr}.feature{min-height:170px}.row{grid-template-columns:1fr}.actions{flex-direction:column}.actions .btn{width:100%}.heroFoot{letter-spacing:.8px}.visual{min-height:340px}.dash{padding:12px}.welcome{padding:12px}.metric{padding:9px}}
+
+.product-showcase{background:#fffdf9}.dashboardFigure{margin:0;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px;box-shadow:0 18px 55px #54200d12}.dashboardFigure img{display:block;width:100%;height:auto;border-radius:11px}.dashboardFigure figcaption{text-align:center;padding:13px 8px 5px;color:#75665c;font-size:13px;font-weight:700}
+.trialCallout{margin:0 0 30px;padding:28px 30px;border-radius:18px;background:linear-gradient(110deg,#54200d,#7b2f12);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:24px;box-shadow:0 16px 38px #54200d20}.trialCallout h3{font:800 clamp(24px,3.4vw,38px)/1.12 Manrope,sans-serif;letter-spacing:-1px;margin:0 0 8px;color:#fff}.trialCallout p{margin:0;color:#f7dfd0;font-size:14px;line-height:1.6}.trialCallout .trialPhones{display:flex;flex-wrap:wrap;gap:10px;flex-shrink:0}.trialCallout a{display:inline-flex;align-items:center;justify-content:center;padding:12px 16px;border-radius:9px;background:#f4510b;color:#fff;font-size:13px;font-weight:800;white-space:nowrap}.trialCallout a.secondary{background:#fff;color:#54200d}.pricing{background:#fbf5ed}.pricingGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;align-items:stretch}.priceCard{background:#fff;border:1px solid #eadfd3;border-radius:16px;padding:22px;display:flex;flex-direction:column;box-shadow:0 10px 30px #54200d0a}.priceCard.featuredPrice{border:2px solid var(--g);transform:translateY(-7px)}.planTag{font-size:9px;letter-spacing:1.2px;font-weight:900;color:var(--g)}.priceCard h3{font:800 20px Manrope;color:var(--b);margin:15px 0 3px}.duration{font-size:11px;color:var(--muted);margin:0}.price{font:800 clamp(25px,2.4vw,32px) Manrope;color:var(--b);margin:18px 0}.price small{font:500 10px 'DM Sans';color:var(--muted)}.priceCard ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:11px;flex:1}.priceCard li{font-size:11px;color:#5f5148}.priceCard li:before{content:'✓';color:var(--g);font-weight:900;margin-right:9px}.priceCard li.no:before{content:'—';color:#c44}.priceCard .btn{font-size:11px;padding:12px 10px}.contactNumbers{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:22px;font-size:12px;color:var(--b)}.contactNumbers b{width:100%;font-size:11px;color:var(--muted)}.contactNumbers a{font-weight:800;color:var(--o)}
+@media(max-width:950px){.pricingGrid{grid-template-columns:repeat(2,1fr)}.priceCard.featuredPrice{transform:none}}@media(max-width:430px){.pricingGrid{grid-template-columns:1fr}.dashboardFigure{padding:7px}.dashboardFigure figcaption{font-size:11px}}
+@media (max-width: 768px) {
+    .brand-logo img {
+        width: 125px;
+        height: 45px;
+    }
+}
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.brand-logo img {
+    display: block;
+    width: 160px;
+    height: 55px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
+}
+
+
+/* =================================
+   AAHA BHOJANAM - MOBILE RESPONSIVE
+================================= */
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* TABLET */
+@media (max-width: 800px) {
+
+    .wrap {
+        width: calc(100% - 36px);
+        max-width: 570px;
+    }
+
+    /* HEADER */
+    .header {
+        height: 68px;
+    }
+
+    .nav {
+        min-height: 68px;
+        gap: 12px;
+    }
+
+    .brand-logo img {
+        width: 135px;
+        height: 48px;
+        object-fit: contain;
+    }
+
+    .menu {
+        display: block;
+        flex-shrink: 0;
+        font-size: 20px;
+        cursor: pointer;
+    }
+
+    .mobile.open {
+        top: 68px;
+        z-index: 20;
+        max-height: calc(100vh - 68px);
+        overflow-y: auto;
+    }
+
+    /* HERO */
+    .hero {
+        padding: 48px 0 24px;
+    }
+
+    .heroGrid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 8vw, 48px);
+        line-height: 1.12;
+        letter-spacing: -1.8px;
+    }
+
+    .lead {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+
+    .visual {
+        width: 100%;
+        min-width: 0;
+        min-height: 350px;
+        overflow: hidden;
+    }
+
+    .orbit {
+        width: 90%;
+        max-width: 400px;
+        height: 280px;
+    }
+
+    .dash {
+        width: 88%;
+        max-width: 475px;
+        transform: none;
+    }
+
+    .float.a {
+        right: 0;
+        top: 5px;
+    }
+
+    .float.c {
+        left: 0;
+        bottom: 5px;
+    }
+
+    .stamp {
+        right: 0;
+        bottom: 0;
+        width: 70px;
+        height: 70px;
+        font-size: 9px;
+    }
+
+    /* GENERAL SECTIONS */
+    .section {
+        padding: 60px 0;
+    }
+
+    .heading {
+        display: block;
+        margin-bottom: 28px;
+    }
+
+    .heading > p {
+        max-width: 100%;
+    }
+
+    .intro,
+    .solutions,
+    .about,
+    .demo {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    /* FEATURES */
+    .grid3 {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .feature {
+        min-width: 0;
+        padding: 18px;
+    }
+
+    /* WORKFLOW */
+    .workflowSteps {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .arrow {
+        transform: rotate(90deg);
+    }
+
+    /* PRODUCT IMAGE */
+    .dashboardFigure {
+        width: 100%;
+        padding: 8px;
+    }
+
+    .dashboardFigure img {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .dashboardFigure figcaption {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+    /* TRIAL */
+    .trialCallout {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 24px;
+    }
+
+    .trialCallout .trialPhones {
+        display: flex;
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .trialCallout a {
+        flex: 1 1 180px;
+        white-space: normal;
+        text-align: center;
+    }
+
+    /* PRICING */
+    .pricingGrid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px;
+    }
+
+    .priceCard {
+        min-width: 0;
+        padding: 18px;
+    }
+
+    .priceCard.featuredPrice {
+        transform: none;
+    }
+
+    /* FOOTER */
+    .footMain {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footLinks {
+        gap: 35px;
+        flex-wrap: wrap;
+    }
+
+    .footBottom {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* MOBILE PHONES */
+@media (max-width: 480px) {
+
+    .wrap {
+        width: calc(100% - 30px);
+    }
+
+    .header,
+    .nav {
+        height: 64px;
+    }
+
+    .brand-logo img {
+        width: 120px;
+        height: 44px;
+    }
+
+    .mobile.open {
+        top: 64px;
+    }
+
+    .hero {
+        padding-top: 38px;
+    }
+
+    .hero h1 {
+        font-size: clamp(33px, 9vw, 40px);
+        letter-spacing: -1.5px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        max-width: 100%;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+    .actions .btn {
+        width: 100%;
+    }
+
+    .visual {
+        min-height: 310px;
+    }
+
+    .dash {
+        width: 92%;
+        padding: 12px;
+        border-radius: 13px;
+    }
+
+    .welcome {
+        padding: 11px;
+        margin: 14px 0 12px;
+    }
+
+    .welcome h3 {
+        font-size: 15px;
+    }
+
+    .metric {
+        padding: 9px;
+    }
+
+    .float {
+        padding: 8px;
+        font-size: 9px;
+    }
+
+    .float.a {
+        right: 0;
+    }
+
+    .float.c {
+        left: 0;
+    }
+
+    .stamp {
+        width: 60px;
+        height: 60px;
+        border-width: 3px;
+        font-size: 8px;
+    }
+
+    .heroFoot {
+        flex-wrap: wrap;
+        gap: 7px;
+        font-size: 7px;
+        letter-spacing: .5px;
+    }
+
+    .section {
+        padding: 48px 0;
+    }
+
+    .section h2 {
+        font-size: 32px;
+        letter-spacing: -1px;
+    }
+
+    /* FEATURES */
+    .grid3,
+    .audiences {
+        grid-template-columns: 1fr;
+    }
+
+    .feature {
+        min-height: auto;
+        padding: 20px;
+    }
+
+    /* WORKFLOW */
+    .workflowSteps {
+        gap: 18px;
+    }
+
+    /* ABOUT */
+    .art {
+        height: 220px;
+    }
+
+    .ring {
+        width: 220px;
+        height: 220px;
+    }
+
+    /* DASHBOARD */
+    .dashboardFigure {
+        padding: 6px;
+        border-radius: 12px;
+    }
+
+    .dashboardFigure figcaption {
+        padding: 10px 5px;
+        font-size: 11px;
+    }
+
+    /* TRIAL */
+    .trialCallout {
+        padding: 20px;
+        border-radius: 13px;
+    }
+
+    .trialCallout h3 {
+        font-size: 27px;
+        line-height: 1.2;
+    }
+
+    .trialCallout .trialPhones {
+        flex-direction: column;
+    }
+
+    .trialCallout a {
+        width: 100%;
+        flex: none;
+    }
+
+    /* PRICING */
+    .pricingGrid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .priceCard {
+        padding: 22px;
+    }
+
+    .priceCard h3 {
+        font-size: 21px;
+    }
+
+    .price {
+        font-size: 32px;
+    }
+
+    .priceCard li {
+        font-size: 13px;
+    }
+
+    /* FOOTER */
+    .footLinks {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .footMain {
+        padding: 35px 0 25px;
+    }
+
+    .footBottom {
+        font-size: 10px;
+    }
+}
+
+
+/* =================================
+   PHONE USABILITY LAYER (desktop unaffected)
+================================= */
+img,video,iframe,embed,object,svg,canvas{max-width:100%}
+img,video{height:auto}
+iframe,embed,object{display:block}
+.menu{align-items:center;justify-content:center;min-width:44px;min-height:44px;line-height:1}
+
+@media (max-width: 800px) {
+    body{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+    h1,h2,h3{overflow-wrap:break-word}
+    .menu{display:inline-flex}
+
+    /* Readable body text */
+    .lead,.copy p,.sectionText,.heading>p,.feature p,.audience p,.step p,
+    .points,.trialCallout p,.priceCard li,.success p,.note,
+    .footLinks a,.contactNumbers,.dashboardFigure figcaption{font-size:16px;line-height:1.65}
+    .duration,.price small,.fine,.footMain small,.footBottom,.form label{font-size:14px}
+    .heroFoot{font-size:11px}
+    .eyebrow{width:auto;max-width:100%;font-size:13px}
+
+    /* Tap targets: at least 44 x 44 */
+    .btn,.priceCard .btn,.trialCallout a{min-height:48px;font-size:16px}
+    .mobile a{display:flex;align-items:center;min-height:48px;font-size:16px}
+    .link,.contactNumbers a,.footLinks a{display:inline-flex;align-items:center;min-height:44px}
+    .footLinks div{gap:0}
+    .brand-logo{min-height:44px}
+    .form input,.form select{height:48px;font-size:16px}
+
+    /* Overflow fixes */
+    .about{padding-left:18px;padding-right:18px}
+    .heroGrid>*,.intro>*,.solutions>*,.demo>*,.about>*{min-width:0}
+    .orbit{max-width:100%}
+    .float{max-width:60%}
+}
+@media (max-width: 480px) {
+    .about{padding-left:15px;padding-right:15px}
+    .footLinks{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+    .footLinks a{overflow-wrap:anywhere}
+}
+</style>
+</head>
+<body>
+<header class="header"><div class="wrap nav"><a href="/" class="brand-logo">
+    <img
+        src="./public/images/ab%20logo.png"
+        alt="AahaBhojanam"
+    >
+</a><nav class="navlinks"><a href="#features">Features</a><a href="#product">Product preview</a><a href="#solutions">Who it's for</a><a href="#why">Why AahaBhojanam</a><a href="#about">About</a><a href="#pricing">Pricing</a></nav><a class="btn navCta" href="tel:+917899589799">Call us ↗</a><button class="menu" id="menu" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile">☰</button></div><nav class="mobile" id="mobile"><a href="#features">Features</a><a href="#product">Product preview</a><a href="#solutions">Who it's for</a><a href="#why">Why AahaBhojanam</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="tel:+917899589799">Call us</a></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap heroGrid"><div><div class="eyebrow"><i class="dot"></i> A simpler way to run your restaurant</div><h1>Good food brings people in. <em>Good systems</em> keep you growing.</h1><p class="lead">Bring your restaurant’s everyday operations together with one thoughtfully designed platform for billing, orders, kitchen workflows and business visibility.</p><div class="actions"><a class="btn" href="tel:+917899589799">Call us →</a><a class="btn outline" href="#features">Explore the platform ↗</a></div><div class="proof"><span class="check">✓</span> Designed around the way food businesses work</div></div>
+<div class="visual"><div class="orbit"></div><div class="dash"><div class="dashTop"><b><i class="live"></i>Restaurant overview</b><span class="muted">Your workspace</span></div><div class="welcome"><div><span class="mini">YOUR DAILY WORKSPACE</span><h3>Everything in its place.</h3><p>A clearer view of the day ahead.</p></div><span class="utensil">♨</span></div><div class="metrics"><div class="metric"><span>Orders</span><b>Manage</b><small>Stay on top of service</small></div><div class="metric"><span>Billing</span><b>Simplify</b><small>Keep checkout moving</small></div><div class="metric"><span>Kitchen</span><b>Coordinate</b><small>Keep teams in sync</small></div><div class="metric"><span>Inventory</span><b>Organise</b><small>Know what you have</small></div></div><div class="dashBottom"><span>🟢 One connected workspace</span><span style="color:var(--o)">✦ Made for hospitality</span></div></div><div class="float a"><span class="floatIcon">▤</span><span>Billing<small>Ready for service</small></span></div><div class="float c"><span class="floatIcon">♨</span><span>Kitchen flow<small>Orders in sync</small></span></div><div class="stamp"><small>AAHA</small>Good food.<br>Better flow.</div></div></div><div class="wrap heroFoot"><span>ONE PLATFORM</span><i></i><span>EVERYDAY OPERATIONS</span><i></i><span>ROOM TO GROW</span></div>
+</section>
+<section class="section product-showcase" id="product"><div class="wrap">
+<div class="heading"><div><div class="label"><i class="dot"></i> A look inside AahaBhojanam</div><h2>A clearer view of your <em>restaurant operations.</em></h2></div><p>Explore a glimpse of the AahaBhojanam dashboard and the tools that help bring everyday restaurant work together.</p></div>
+<figure class="dashboardFigure"><img
+  src="./public/images/dashboard-suite.png"
+  alt="AahaBhojanam Dashboard Preview"
+  class="dashboard-preview"
+><figcaption>The image varies from the actual product.</figcaption></figure>
+</div></section>
+<section class="section" id="why"><div class="wrap intro"><div><div class="label"><i class="dot"></i> The AahaBhojanam approach</div><h2>Spend less time juggling systems. <em>More time</em> building your food business.</h2></div><div class="copy"><p>Running a food business means balancing a hundred little things at once. AahaBhojanam is being built to bring the important pieces of restaurant operations into one connected place.</p><p>From the counter to the kitchen to the bigger business picture, our goal is to make everyday work feel simpler and more organised.</p><a class="link" href="#features">See what you can manage ↗</a></div></div></section>
+<section class="section features" id="features"><div class="wrap"><div class="heading"><div><div class="label"><i class="dot"></i> One connected platform</div><h2>The moving parts of your restaurant, <em>working together.</em></h2></div><p>Thoughtful tools for the work that happens before, during and after every service.</p></div><div class="grid3">
+<article class="feature"><div class="featureIcon">▤</div><span class="num">01</span><h3>Billing that keeps service moving</h3><p>Create clear, accurate bills and keep the checkout experience smooth during busy hours.</p></article>
+<article class="feature"><div class="featureIcon">☷</div><span class="num">02</span><h3>Orders, organised</h3><p>Bring order taking and order status into a single, easy-to-follow workflow.</p></article>
+<article class="feature"><div class="featureIcon">♨</div><span class="num">03</span><h3>A calmer kitchen</h3><p>Help your front-of-house and kitchen teams stay in sync from order to preparation.</p></article>
+<article class="feature"><div class="featureIcon">▣</div><span class="num">04</span><h3>Know what is in stock</h3><p>Keep an eye on ingredients and supplies so your team can plan with more confidence.</p></article>
+<article class="feature"><div class="featureIcon">▥</div><span class="num">05</span><h3>See how business is doing</h3><p>Turn everyday activity into useful reports that help you understand your restaurant.</p></article>
+<article class="feature"><div class="featureIcon">◫</div><span class="num">06</span><h3>Built to grow with you</h3><p>A product direction designed to support individual outlets and growing restaurant groups.</p></article>
+</div><p class="note">• Product capabilities are being developed. Final availability may vary by plan and release.</p></div></section>
+<section class="section" id="solutions"><div class="wrap solutions"><div><div class="label"><i class="dot"></i> Made for food businesses</div><h2>Different kitchens. <em>One shared goal.</em></h2><p class="sectionText">Whether you serve a quick breakfast, pour the afternoon coffee or run a busy delivery kitchen, your operations deserve tools that fit the way you work.</p><a class="btn dark" href="tel:+917899589799">Talk to our team →</a></div><div class="audiences"><article class="audience"><div class="audienceIcon">▣</div><h3>Restaurants</h3><p>Coordinate service, orders and everyday operations.</p></article><article class="audience"><div class="audienceIcon">☕</div><h3>Cafés & bakeries</h3><p>Keep counter service and customer orders moving.</p></article><article class="audience"><div class="audienceIcon">♨</div><h3>Cloud kitchens</h3><p>Bring order flow and kitchen coordination together.</p></article><article class="audience"><div class="audienceIcon">✦</div><h3>Food businesses</h3><p>Build better visibility into the work behind every sale.</p></article></div></div></section>
+<section class="section workflow"><div class="wrap"><div class="label"><i class="dot"></i> A better everyday rhythm</div><h2>From the first order to the <em>last table.</em></h2><p class="sectionText">A connected view of the moments that make a restaurant day.</p><div class="workflowSteps"><article class="step"><div class="stepIcon">▤</div><span>01 / COUNTER</span><h3>Take the order</h3><p>Keep order entry and billing straightforward.</p></article><div class="arrow">→</div><article class="step"><div class="stepIcon">♨</div><span>02 / KITCHEN</span><h3>Prepare with clarity</h3><p>Help teams stay aligned as orders move.</p></article><div class="arrow">→</div><article class="step"><div class="stepIcon">▥</div><span>03 / BUSINESS</span><h3>Understand the day</h3><p>Review activity and plan what comes next.</p></article></div></div></section>
+<section class="section about" id="about"><div class="wrap" style="display:contents"><div class="art"><div class="ring"></div><div class="plate"><div class="plateInner">♨<b>AAHA</b></div></div></div><div class="aboutCopy"><div class="label">✳ Rooted in hospitality</div><h2>Technology should make hospitality feel <em>more human.</em></h2><p class="sectionText">AahaBhojanam brings together the warmth of food and the clarity of thoughtful technology. We’re building with the everyday realities of food businesses in mind — practical workflows, simpler operations and room to grow.</p><div class="by"><small>BUILT BY</small><b>Penta Byte Labs</b><small>Envision. Engineer. Execute.</small></div></div></div></section>
+
+<section class="section pricing" id="pricing"><div class="wrap">
+<div class="heading"><div><div class="label"><i class="dot"></i> Simple, transparent plans</div><h2>Choose the plan that <em>fits your business.</em></h2></div><p>Pick a billing duration and feature set that works for your restaurant. Contact us if you need help choosing.</p></div>
+<div class="trialCallout"><div><h3>Call us to get started with your 14-day trial!</h3><p>Experience AahaBhojanam and see how it can simplify your restaurant operations.</p></div><div class="trialPhones"><a href="tel:+917899589799">Call 78995 89799</a><a class="secondary" href="tel:+918123519289">Call 81235 19289</a></div></div>
+<div class="pricingGrid">
+<article class="priceCard"><span class="planTag">BASIC · ANNUAL</span><h3>Basic Plan</h3><p class="duration">12 months</p><div class="price">₹5,999 <small>/ year</small></div><ul><li class="no">Internet connectivity</li><li class="no">QR ordering</li><li class="no">Cloud features</li><li>Billing</li><li>KOT</li><li>POS</li><li>Utilities</li></ul><a class="btn outline full" href="tel:+917899589799">Call to enquire →</a></article>
+<article class="priceCard"><span class="planTag">BASIC · 6 MONTHS</span><h3>Basic Plan</h3><p class="duration">6 months</p><div class="price">₹3,999 <small>/ 6 months</small></div><ul><li class="no">Internet connectivity</li><li class="no">QR ordering</li><li class="no">Cloud features</li><li>Billing</li><li>KOT</li><li>POS</li><li>Utilities</li></ul><a class="btn outline full" href="tel:+917899589799">Call to enquire →</a></article>
+<article class="priceCard featuredPrice"><span class="planTag">PLUS · ANNUAL</span><h3>Plus Plan</h3><p class="duration">12 months</p><div class="price">₹8,999 <small>/ year</small></div><ul><li>Internet connectivity</li><li>QR ordering</li><li>Cloud features</li><li>Billing</li><li>KOT</li><li>POS</li><li>GST</li><li>Utilities</li><li>Report analysis</li></ul><a class="btn full" href="tel:+917899589799">Call to enquire →</a></article>
+<article class="priceCard"><span class="planTag">PLUS · 6 MONTHS</span><h3>Plus Plan</h3><p class="duration">6 months</p><div class="price">₹4,999 <small>/ 6 months</small></div><ul><li>Internet connectivity</li><li>QR ordering</li><li>Cloud features</li><li>Billing</li><li>KOT</li><li>POS</li><li>GST</li><li>Utilities</li><li>Report analysis</li></ul><a class="btn outline full" href="tel:+917899589799">Call to enquire →</a></article>
+</div><p class="note">A 14-day free demo is available. Customisation options can be discussed with our team. Prices and plan inclusions are subject to confirmation at the time of purchase.</p>
+</div></section>
+
+</main>
+<footer><div class="wrap footMain"><div><a href="/" class="brand-logo">
+    <img
+        src="./public/images/ab%20logo.png"
+        alt="AahaBhojanam"
+    >
+</a><p>Smarter Business, Better Bhojanam.</p><small>A product by Penta Byte Labs</small></div><div class="footLinks"><div><b>Explore</b><a href="#features">Features</a><a href="#solutions">Solutions</a><a href="#why">Why AahaBhojanam</a><a href="#pricing">Pricing</a></div><div><b>Contact</b><a href="tel:+917899589799">+91 78995 89799</a><a href="tel:+918123519289">+91 81235 19289</a><a href="https://pentabytelabs.com" target="_blank" rel="noreferrer">Penta Byte Labs ↗</a></div></div></div><div class="wrap footBottom"><span>© <span id="year"></span> AahaBhojanam. All rights reserved.</span><span>Made for the people who make good food.</span></div></footer>
+<script>
+const menu=document.getElementById('menu'), mobile=document.getElementById('mobile');
+const setMenu=open=>{mobile.classList.toggle('open',open);menu.setAttribute('aria-expanded',open);menu.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');menu.textContent=open?'✕':'☰';};
+menu.addEventListener('click',()=>setMenu(!mobile.classList.contains('open')));
+mobile.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobile.classList.contains('open')){setMenu(false);menu.focus();}});
+matchMedia('(min-width: 801px)').addEventListener('change',e=>{if(e.matches)setMenu(false);});
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
