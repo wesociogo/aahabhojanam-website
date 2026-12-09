@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fff8ef">
   <title>Restaurant Billing Software & POS System | AahaBhojanam</title>
   <meta name="description" content="Simplify restaurant billing, POS orders and kitchen workflows with AahaBhojanam. Explore restaurant billing software for restaurants, cafés, bakeries and cloud kitchens.">
@@ -41,6 +41,49 @@
     .split{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.callout{background:var(--brown);color:#fff;border-radius:18px;padding:30px}.callout h2{color:#fff;margin-top:0}.callout p{color:#e7d3c7}.callout .btn{background:var(--orange);border-color:var(--orange)}
     .faq{max-width:850px}.faq details{padding:18px 0;border-bottom:1px solid var(--line)}.faq summary{cursor:pointer;font:700 16px Manrope;color:var(--brown)}.faq details p{color:var(--muted);font-size:14px;margin-bottom:0}
     footer{background:#2d160e;color:#fff;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:30px;align-items:center}.foot p{font-size:13px;color:#c4b0a4}.footlinks{display:flex;gap:20px;flex-wrap:wrap;font-size:13px;color:#e6d7ce}
+     /* Mobile overflow fix */
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: hidden;
+    }
+    
+    .wrap {
+      width: min(1120px, calc(100% - 30px));
+      max-width: 100%;
+    }
+    
+    .heroGrid,
+    .heroGrid > *,
+    .split,
+    .split > * {
+      min-width: 0;
+    }
+    
+    h1, h2, p {
+      overflow-wrap: break-word;
+    }
+    
+    @media (max-width: 520px) {
+      .hero {
+        padding: 42px 0;
+      }
+    
+      h1 {
+        font-size: clamp(32px, 9vw, 38px);
+        line-height: 1.12;
+        letter-spacing: -1.2px;
+      }
+    
+      .lead {
+        font-size: 15px;
+      }
+    
+      .visual {
+        width: 100%;
+        max-width: 100%;
+      }
+    }
     @media(max-width:850px){.navlinks,.navCta{display:none}.menu{display:block}.mobile{display:none;padding:8px 20px 18px;background:#fffdf9}.mobile.open{display:grid}.mobile a{padding:12px 0;border-top:1px solid var(--line);font-weight:700;color:var(--brown)}.heroGrid,.split{grid-template-columns:1fr;gap:30px}.visual{transform:none}.featureGrid{grid-template-columns:repeat(2,1fr)}.audienceGrid{grid-template-columns:repeat(2,1fr)}.section{padding:60px 0}.foot{align-items:flex-start;flex-direction:column}}
     @media(max-width:520px){.wrap{width:calc(100% - 30px)}.hero{padding:48px 0}.heroGrid{gap:24px}h1{font-size:38px;letter-spacing:-1.5px}.actions{flex-direction:column}.actions .btn{width:100%}.featureGrid,.audienceGrid{grid-template-columns:1fr}.visual{padding:17px}.section{padding:48px 0}.footlinks{gap:12px 18px}}
   </style>
